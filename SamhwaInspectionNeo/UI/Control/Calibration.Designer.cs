@@ -69,7 +69,6 @@
             this.col기준값 = new DevExpress.XtraGrid.Columns.GridColumn();
             this.col최소값 = new DevExpress.XtraGrid.Columns.GridColumn();
             this.col최대값 = new DevExpress.XtraGrid.Columns.GridColumn();
-            this.col보정값 = new DevExpress.XtraGrid.Columns.GridColumn();
             this.col교정값 = new DevExpress.XtraGrid.Columns.GridColumn();
             this.col측정값 = new DevExpress.XtraGrid.Columns.GridColumn();
             this.col결과값 = new DevExpress.XtraGrid.Columns.GridColumn();
@@ -205,7 +204,6 @@
             this.layoutControlItem3.Padding = new DevExpress.XtraLayout.Utils.Padding(4, 4, 4, 4);
             this.layoutControlItem3.Size = new System.Drawing.Size(195, 33);
             this.layoutControlItem3.SizeConstraintsType = DevExpress.XtraLayout.SizeConstraintsType.Custom;
-            this.layoutControlItem3.TextSize = new System.Drawing.Size(0, 0);
             this.layoutControlItem3.TextVisible = false;
             // 
             // layoutControlItem1
@@ -215,7 +213,6 @@
             this.layoutControlItem1.Name = "layoutControlItem1";
             this.layoutControlItem1.Size = new System.Drawing.Size(207, 33);
             this.layoutControlItem1.Text = "지그 위치 선택";
-            this.layoutControlItem1.TextSize = new System.Drawing.Size(0, 0);
             this.layoutControlItem1.TextVisible = false;
             // 
             // layoutControlItem2
@@ -225,7 +222,6 @@
             this.layoutControlItem2.Name = "layoutControlItem2";
             this.layoutControlItem2.Size = new System.Drawing.Size(200, 33);
             this.layoutControlItem2.Text = "플로우 선택";
-            this.layoutControlItem2.TextSize = new System.Drawing.Size(0, 0);
             this.layoutControlItem2.TextVisible = false;
             // 
             // layoutControlItem4
@@ -234,7 +230,6 @@
             this.layoutControlItem4.Location = new System.Drawing.Point(786, 0);
             this.layoutControlItem4.Name = "layoutControlItem4";
             this.layoutControlItem4.Size = new System.Drawing.Size(190, 33);
-            this.layoutControlItem4.TextSize = new System.Drawing.Size(0, 0);
             this.layoutControlItem4.TextVisible = false;
             // 
             // layoutControlItem5
@@ -243,16 +238,13 @@
             this.layoutControlItem5.Location = new System.Drawing.Point(605, 0);
             this.layoutControlItem5.Name = "layoutControlItem5";
             this.layoutControlItem5.Size = new System.Drawing.Size(181, 33);
-            this.layoutControlItem5.TextSize = new System.Drawing.Size(0, 0);
             this.layoutControlItem5.TextVisible = false;
             // 
             // emptySpaceItem1
             // 
-            this.emptySpaceItem1.AllowHotTrack = false;
             this.emptySpaceItem1.Location = new System.Drawing.Point(407, 0);
             this.emptySpaceItem1.Name = "emptySpaceItem1";
             this.emptySpaceItem1.Size = new System.Drawing.Size(198, 33);
-            this.emptySpaceItem1.TextSize = new System.Drawing.Size(0, 0);
             // 
             // barManager1
             // 
@@ -299,7 +291,6 @@
             this.barDockControlLeft.CausesValidation = false;
             this.barDockControlLeft.Dock = System.Windows.Forms.DockStyle.Left;
             this.barDockControlLeft.Location = new System.Drawing.Point(0, 0);
-            this.barDockControlLeft.Manager = null;
             this.barDockControlLeft.Size = new System.Drawing.Size(0, 723);
             // 
             // barDockControlRight
@@ -307,7 +298,6 @@
             this.barDockControlRight.CausesValidation = false;
             this.barDockControlRight.Dock = System.Windows.Forms.DockStyle.Right;
             this.barDockControlRight.Location = new System.Drawing.Point(1181, 0);
-            this.barDockControlRight.Manager = null;
             this.barDockControlRight.Size = new System.Drawing.Size(0, 723);
             // 
             // barDockControlBottom
@@ -315,7 +305,6 @@
             this.barDockControlBottom.CausesValidation = false;
             this.barDockControlBottom.Dock = System.Windows.Forms.DockStyle.Bottom;
             this.barDockControlBottom.Location = new System.Drawing.Point(0, 723);
-            this.barDockControlBottom.Manager = null;
             this.barDockControlBottom.Size = new System.Drawing.Size(1181, 0);
             // 
             // barDockControlTop
@@ -323,7 +312,6 @@
             this.barDockControlTop.CausesValidation = false;
             this.barDockControlTop.Dock = System.Windows.Forms.DockStyle.Top;
             this.barDockControlTop.Location = new System.Drawing.Point(0, 0);
-            this.barDockControlTop.Manager = null;
             this.barDockControlTop.Size = new System.Drawing.Size(1181, 0);
             // 
             // Bind검사결과
@@ -366,7 +354,6 @@
             this.col기준값,
             this.col최소값,
             this.col최대값,
-            this.col보정값,
             this.col교정값,
             this.col측정값,
             this.col결과값,
@@ -473,14 +460,6 @@
             this.col최대값.FieldName = "최대값";
             this.col최대값.Name = "col최대값";
             this.col최대값.OptionsColumn.TabStop = false;
-            // 
-            // col보정값
-            // 
-            this.col보정값.AppearanceHeader.Options.UseTextOptions = true;
-            this.col보정값.AppearanceHeader.TextOptions.HAlignment = DevExpress.Utils.HorzAlignment.Center;
-            this.col보정값.FieldName = "보정값";
-            this.col보정값.Name = "col보정값";
-            this.col보정값.OptionsColumn.TabStop = false;
             // 
             // col교정값
             // 
@@ -620,7 +599,6 @@
         private DevExpress.XtraGrid.Columns.GridColumn col기준값;
         private DevExpress.XtraGrid.Columns.GridColumn col최소값;
         private DevExpress.XtraGrid.Columns.GridColumn col최대값;
-        private DevExpress.XtraGrid.Columns.GridColumn col보정값;
         private DevExpress.XtraGrid.Columns.GridColumn col교정값;
         private DevExpress.XtraGrid.Columns.GridColumn col측정값;
         private DevExpress.XtraGrid.Columns.GridColumn col결과값;

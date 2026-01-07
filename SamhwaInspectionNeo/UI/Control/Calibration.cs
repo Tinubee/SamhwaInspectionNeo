@@ -24,10 +24,6 @@ namespace SamhwaInspectionNeo.UI.Control
             Flow3Rear,
             Flow4Front,
             Flow4Rear,
-            Flow5Front,
-            Flow5Rear,
-            Flow6Front,
-            Flow6Rear,
         }
 
         String 로그영역 = "보정값설정";

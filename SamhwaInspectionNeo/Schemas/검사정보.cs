@@ -178,33 +178,8 @@ namespace SamhwaInspectionNeo.Schemas
         [Result(검사그룹.CTQ, 결과분류.Summary, 장치구분.Cam01)]
         우하위치도 = 1604,
 
-        [Result(검사그룹.CTQ, 결과분류.Summary, 장치구분.Cam01)]
-        좌상작은홀경 = 1701,
-        [Result(검사그룹.CTQ, 결과분류.Summary, 장치구분.Cam01)]
-        중상작은홀경 = 1702,
-        [Result(검사그룹.CTQ, 결과분류.Summary, 장치구분.Cam01)]
-        우상작은홀경 = 1703,
-        [Result(검사그룹.CTQ, 결과분류.Summary, 장치구분.Cam01)]
-        좌하작은홀경 = 1704,
-        [Result(검사그룹.CTQ, 결과분류.Summary, 장치구분.Cam01)]
-        중하작은홀경 = 1705,
-        [Result(검사그룹.CTQ, 결과분류.Summary, 장치구분.Cam01)]
-        우하작은홀경 = 1706,
-        [Result(검사그룹.CTQ, 결과분류.Summary, 장치구분.Cam01)]
-        좌상작은홀경Burr = 1711,
-        [Result(검사그룹.CTQ, 결과분류.Summary, 장치구분.Cam01)]
-        중상작은홀경Burr = 1712,
-        [Result(검사그룹.CTQ, 결과분류.Summary, 장치구분.Cam01)]
-        우상작은홀경Burr = 1713,
-        [Result(검사그룹.CTQ, 결과분류.Summary, 장치구분.Cam01)]
-        좌하작은홀경Burr = 1714,
-        [Result(검사그룹.CTQ, 결과분류.Summary, 장치구분.Cam01)]
-        중하작은홀경Burr = 1715,
-        [Result(검사그룹.CTQ, 결과분류.Summary, 장치구분.Cam01)]
-        우하작은홀경Burr = 1716,
-
-        [Result(검사그룹.SURFACE, 결과분류.Summary, 장치구분.Cam03)]
-        상부표면검사 = 5000,
+        //[Result(검사그룹.SURFACE, 결과분류.Summary, 장치구분.Cam03)]
+        //상부표면검사 = 5000,
         [Result(검사그룹.SURFACE, 결과분류.Summary, 장치구분.Cam04)]
         하부표면검사 = 5100,
     }

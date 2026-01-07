@@ -108,13 +108,13 @@ namespace SamhwaInspectionNeo.UI.Control
         private void B트리거초기화_Click(object sender, EventArgs e)
         {
             if (!MvUtils.Utils.Confirm("트리거카운트를 초기화 하시겠습니까?")) return;
-            Global.트리거보드제어.ClearAllTrigger();
+            Global.트리거보드제어?.ClearAllTrigger();
         }
 
         private void B엔코더초기화_Click(object sender, EventArgs e)
         {
             if (!MvUtils.Utils.Confirm("엔코더 위치값을 초기화 하시겠습니까?")) return;
-            Global.트리거보드제어.ClearAllPosition();
+            Global.트리거보드제어?.ClearAllPosition();
         }
 
         private void B트리거보드초기화_Click(object sender, EventArgs e)

@@ -211,6 +211,7 @@ namespace SamhwaInspectionNeo.Schemas
 
                 if (Data.PageIndex == 1)
                 {
+                    Debug.Write("검사스플생성");
                     for (int lop = 0; lop < this.치수검사카메라.roi.Length; lop++)
                         this.검사스플생성(lop);
 
@@ -718,7 +719,7 @@ namespace SamhwaInspectionNeo.Schemas
         [JsonIgnore, Description("채널번호")]
         public UInt32 Channel;
         [JsonIgnore, Description("카메라 설정 파일")]
-        public string CamFile { get; set; } = "LA-CM-16K05A_L16380SC.cam";
+        public string CamFile { get; set; } = "LineCameraConfig.cam";
         [JsonIgnore, Description("그래버 보드 Index")]
         public UInt32 DriverIndex { get; set; } = 0;
         [JsonIgnore, Description("Connector")]
@@ -730,7 +731,7 @@ namespace SamhwaInspectionNeo.Schemas
         [JsonIgnore, Description("SeqLength_pg")]
         public Int32 SeqLength_pg { get; set; } = 2;
         [JsonIgnore, Description("Page Length")]
-        public Int32 PageLength_Ln { get; set; } = 45000;
+        public Int32 PageLength_Ln { get; set; } = 40000;
         [JsonIgnore]
         private MC.CALLBACK CamCallBack;
 
@@ -742,7 +743,7 @@ namespace SamhwaInspectionNeo.Schemas
         public Int32 SplitPointStart { get; set; } = 0;
         public Int32 SplitPointX { get; set; } = 0;
         public Int32 SplitPointY { get; set; } = 0;
-        public Rect[] roi = new Rect[6];
+        public Rect[] roi = new Rect[4];
 
         public EuresysLink(카메라구분 구분)
         {
@@ -789,12 +790,16 @@ namespace SamhwaInspectionNeo.Schemas
                 //    this.roi[lop] = new Rect(SplitPointX, SplitPointStart + (SplitPointY * lop), this.width, 13000);
                 //}
 
-                this.roi[0] = new Rect(0, 1919, this.width, 13000);
-                this.roi[1] = new Rect(0, 15520, this.width, 13000);
-                this.roi[2] = new Rect(0, 29118, this.width, 13000);
-                this.roi[3] = new Rect(0, 42732, this.width, 13000);
-                this.roi[4] = new Rect(0, 56267, this.width, 13000);
-                this.roi[5] = new Rect(0, 69909, this.width, 13000);
+                for (int lop = 0; lop < this.roi.Length; lop++)
+                {
+                    this.roi[lop] = new Rect(SplitPointX, SplitPointStart + (SplitPointY * lop), this.width, 18000);
+                }
+                //this.roi[0] = new Rect(0, 1919, this.width, 13000);
+                //this.roi[1] = new Rect(0, 15520, this.width, 13000);
+                //this.roi[2] = new Rect(0, 29118, this.width, 13000);
+                //this.roi[3] = new Rect(0, 42732, this.width, 13000);
+                //this.roi[4] = new Rect(0, 56267, this.width, 13000);
+                //this.roi[5] = new Rect(0, 69909, this.width, 13000);
 
                 return true;
             }
