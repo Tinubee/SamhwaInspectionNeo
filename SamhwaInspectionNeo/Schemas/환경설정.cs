@@ -23,7 +23,7 @@ namespace SamhwaInspectionNeo.Schemas
         [Description("프로그램 동작구분"), JsonProperty("RunType")]
         public 동작구분 동작구분 { get; set; } = 동작구분.Live;
         [Translation("Config Path", "설정 저장 경로"), JsonProperty("ConfigSavePath")]
-        public String 기본경로 { get; set; } = @"C:\VISION\Config";// Path.Combine(Application.StartupPath, @"Config");
+        public String 기본경로 { get; set; } = @"C:\VISION_Old\Config";// Path.Combine(Application.StartupPath, @"Config");
         [Translation("Document Save Path", "문서 저장 경로"), JsonProperty("DocumentSavePath")]
         public String 문서저장경로 { get; set; } = @"C:\VISION\SaveData";
         [Translation("Image Save Path", "사진 저장 경로"), JsonProperty("ImageSavePath")]
